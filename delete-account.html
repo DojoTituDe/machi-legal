@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Machi — Suppression de compte et des données</title>
+  <style>
+    :root {
+      --green: #44A44C;
+      --green-soft: #EAF6EB;
+      --danger: #C62828;
+      --danger-soft: #FDECEA;
+      --bg: #F7F9F7;
+      --card: #FFFFFF;
+      --text: #1E241E;
+      --muted: #5A655A;
+      --border: #E2E8E2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    nav {
+      margin-bottom: 24px;
+      font-size: 0.92rem;
+    }
+    nav a {
+      color: var(--green);
+      text-decoration: none;
+      margin-right: 16px;
+      font-weight: 600;
+    }
+    .sheet {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 28px 36px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.8rem;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      color: var(--green);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+    .box {
+      background: var(--green-soft);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--danger);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 10px;
+      margin-top: 8px;
+    }
+    ol, ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="./index.html">← Accueil</a>
+      <a href="./privacy.html">Politique de confidentialité</a>
+      <a href="./terms.html">Conditions d'utilisation</a>
+    </nav>
+
+    <div class="sheet">
+      <h1>Suppression de votre compte Machi et de vos données</h1>
+      <p class="meta">Application : <strong>Machi</strong> (iOS &amp; Android) • Dernière mise à jour : 30 novembre 2026</p>
+
+      <p>
+        Conformément au RGPD et aux règles de Google Play et de l'App Store, vous pouvez demander à tout moment la suppression définitive de votre compte <strong>Machi</strong> et des données personnelles qui y sont associées.
+      </p>
+
+      <h2>Option 1 — Suppression immédiate depuis l'application Machi (recommandé)</h2>
+      <div class="box">
+        <ol>
+          <li>Ouvrez l'application <strong>Machi</strong> sur votre téléphone (iOS ou Android) et connectez-vous à votre compte.</li>
+          <li>Rendez-vous dans l'onglet <strong>Famille</strong> (ou ouvrez le menu <strong>⋮ / …</strong> en haut à droite si vous êtes encore sur l'écran de configuration initiale).</li>
+          <li>Appuyez sur <strong>« Supprimer mon compte »</strong> tout en bas de l'écran.</li>
+          <li>Confirmez en appuyant sur <strong>« Supprimer définitivement »</strong>.</li>
+        </ol>
+        <p style="margin:0;"><strong>Délai :</strong> la suppression du compte et des données personnelles est <strong>immédiate et irréversible</strong>.</p>
+      </div>
+
+      <h2>Option 2 — Demande de suppression par e-mail (sans ouvrir l'application)</h2>
+      <p>
+        Si vous avez déjà désinstallé l'application Machi ou ne parvenez plus à vous connecter, envoyez une demande de suppression depuis l'adresse e-mail associée à votre compte :
+      </p>
+      <p>
+        <a class="btn" href="mailto:support@ohtamaria.com?subject=Demande%20de%20suppression%20de%20compte%20Machi&amp;body=Bonjour%2C%0A%0AJe%20souhaite%20supprimer%20d%C3%A9finitivement%20mon%20compte%20Machi%20associ%C3%A9%20%C3%A0%20l'adresse%20e-mail%20suivante%20%3A%20">
+          Demander la suppression par e-mail (support@ohtamaria.com)
+        </a>
+      </p>
+      <p>
+        Adresse de contact : <a href="mailto:support@ohtamaria.com">support@ohtamaria.com</a>.<br />
+        <strong>Délai de traitement :</strong> sous <strong>7 jours ouvrés maximum</strong> à compter de la réception de votre demande, avec confirmation par retour d'e-mail.
+      </p>
+
+      <h2>Détail des données supprimées et conservées</h2>
+      <ul>
+        <li>
+          <strong>Données supprimées définitivement (sans délai de conservation supplémentaire) :</strong>
+          <ul>
+            <li>Compte d'authentification (adresse e-mail, identifiant utilisateur unique, sessions et jetons OAuth)</li>
+            <li>Profil parent (prénom, nom, rôle, avatar, préférences d'affichage et de notification, mode « Ne pas déranger »)</li>
+            <li>Historique de présence (check-ins), notifications reçues/envoyées, invitations émises et signalements d'état des lieux</li>
+            <li><strong>Si vous êtes le seul parent membre de votre famille :</strong> l'entité famille, les profils de vos enfants (prénoms, âges, avatars), leurs liens d'amitié et les surnoms associés sont également intégralement supprimés.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Données conservées ou anonymisées :</strong>
+          <ul>
+            <li><strong>Si un second parent est toujours membre actif de la famille :</strong> la famille et les profils des enfants sont conservés afin de ne pas interrompre le compte du second parent, mais toute référence à votre compte supprimé en est dissociée.</li>
+            <li><strong>Lieux communautaires (parcs, aires de jeux, cafés, lieux culturels) :</strong> les fiches de lieux publics éventuellement créées pour la communauté sont conservées de manière <strong>totalement anonymisée</strong> (l'identifiant du créateur est effacé et remplacé par <code>NULL</code>), sans aucun lien avec votre identité.</li>
+            <li>Aucune donnée personnelle n'est conservée à des fins commerciales ou publicitaires après la suppression du compte.</li>
+          </ul>
+        </li>
+      </ul>
+
+      <hr />
+
+      <h2>English Summary — Account &amp; Data Deletion (Machi App)</h2>
+      <p>
+        Users of the <strong>Machi</strong> mobile application can permanently delete their account and personal data at any time:
+      </p>
+      <ul>
+        <li><strong>In-app (instant deletion):</strong> Open <strong>Machi</strong> → go to the <strong>Famille</strong> tab (or the top-right <strong>⋮ / …</strong> menu during onboarding) → tap <strong>“Supprimer mon compte” (Delete my account)</strong> → confirm.</li>
+        <li><strong>Via web / email (without the app):</strong> Email <a href="mailto:support@ohtamaria.com">support@ohtamaria.com</a> from the email address registered with your Machi account. Requests are processed within <strong>7 business days</strong>.</li>
+        <li><strong>Deleted vs. retained data:</strong> Your authentication credentials, profile, check-ins, notifications, invitations, and (if you are the sole parent in your family) your family and children's profiles are permanently deleted with no additional retention period. Public community places (parks/venues) you contributed remain in the shared directory in fully anonymized form (creator ID set to <code>NULL</code>).</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

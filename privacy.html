@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Machi — Politique de confidentialité</title>
+  <style>
+    :root {
+      --green: #44A44C;
+      --bg: #F7F9F7;
+      --card: #FFFFFF;
+      --text: #1E241E;
+      --muted: #5A655A;
+      --border: #E2E8E2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    nav {
+      margin-bottom: 24px;
+      font-size: 0.92rem;
+    }
+    nav a {
+      color: var(--green);
+      text-decoration: none;
+      margin-right: 16px;
+      font-weight: 600;
+    }
+    .sheet {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 28px 36px;
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; color: var(--green); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="./index.html">← Accueil</a>
+      <a href="./delete-account.html">Suppression de compte</a>
+      <a href="./terms.html">Conditions d'utilisation</a>
+    </nav>
+
+    <div class="sheet">
+      <h1>Politique de confidentialité — Machi</h1>
+      <p class="meta">Dernière mise à jour : 30 novembre 2026 • Contact : <a href="mailto:support@ohtamaria.com">support@ohtamaria.com</a></p>
+
+      <p>
+        <strong>Machi</strong> est une application mobile destinée aux parents permettant de signaler ponctuellement leur présence dans un lieu familial (parc, aire de jeux, café, lieu culturel) aux familles des amis de leurs enfants. La protection de la vie privée des familles est au cœur de la conception de Machi : <strong>aucune publicité, aucun profilage et aucune revente de données</strong>.
+      </p>
+
+      <h2>1. Données collectées</h2>
+      <ul>
+        <li><strong>Données de compte et d'identité :</strong> adresse e-mail, identifiant unique de compte, prénom, nom, libellé de rôle (ex. père, mère, parent) et choix d'avatar illustratif.</li>
+        <li><strong>Données familiales saisies par les parents :</strong> nom de la famille, prénom, âge et avatar illustratif des enfants, liens d'amitié acceptés entre familles, surnoms privés éventuels et préférences de notification par contact.</li>
+        <li><strong>Localisation précise (ponctuelle uniquement) :</strong> votre position GPS est consultée <strong>uniquement lorsque vous appuyez volontairement</strong> sur le bouton de découverte / check-in ou lors de la création d'un nouveau lieu afin d'identifier les lieux situés dans un rayon proche. <strong>Machi ne suit jamais votre position en arrière-plan ni en continu.</strong></li>
+        <li><strong>Données d'activité dans l'application :</strong> check-ins et départs manuels, équipements optionnels indiqués pour la sortie (vélo, trottinette, rollers, skate), notifications in-app et signalements communautaires éphémères sur l'état d'un lieu (affluence, météo, état — automatiquement purgés après 24 heures).</li>
+      </ul>
+
+      <h2>2. Finalités du traitement</h2>
+      <p>Les données collectées sont utilisées <strong>exclusivement pour le fonctionnement de l'application</strong> :</p>
+      <ul>
+        <li>Créer et sécuriser votre compte utilisateur et votre espace famille ;</li>
+        <li>Établir les liens d'amitié sur invitation mutuelle (QR code ou lien temporaire de 48h) ;</li>
+        <li>Vous proposer les lieux proches lors d'un check-in et enrichir le répertoire communautaire de lieux ;</li>
+        <li>Prévenir uniquement les familles amies autorisées lorsque vous effectuez un check-in avec vos enfants.</li>
+      </ul>
+      <p>Machi n'utilise aucun SDK publicitaire ni aucun traceur inter-applications.</p>
+
+      <h2>3. Partage et destinataires des données</h2>
+      <ul>
+        <li><strong>Autres utilisateurs :</strong> seuls les membres de votre famille et les familles avec lesquelles vous avez mutuellement validé un lien d'amitié peuvent voir les informations liées à vos check-ins (selon vos règles d'exclusion par ami). Votre adresse e-mail n'est jamais exposée aux autres familles.</li>
+        <li><strong>Sous-traitants techniques :</strong>
+          <ul>
+            <li><strong>Supabase</strong> (hébergement sécurisé de la base de données PostgreSQL et du service d'authentification) ;</li>
+            <li><strong>Apple</strong> (Sign in with Apple et notifications push APNs sur iOS) ;</li>
+            <li><strong>Google</strong> (Google Sign-In et services de notifications / localisation sur Android).</li>
+          </ul>
+        </li>
+      </ul>
+
+      <h2>4. Sécurité et chiffrement</h2>
+      <p>
+        Toutes les communications entre l'application mobile Machi et nos serveurs sont <strong>chiffrées en transit via HTTPS / TLS</strong>. L'accès aux données en base est strictement cloisonné par famille grâce à des règles de sécurité au niveau des lignes (Row Level Security).
+      </p>
+
+      <h2>5. Conservation et suppression des données</h2>
+      <ul>
+        <li>Vos données de compte et de famille sont conservées tant que votre compte est actif.</li>
+        <li>Les signalements d'état d'un lieu (météo, affluence) sont automatiquement supprimés au bout de 24 heures.</li>
+        <li>Vous pouvez supprimer un enfant, retirer une autorisation de notification ou <strong>supprimer intégralement votre compte</strong> à tout moment directement depuis l'application (onglet <em>Famille → Supprimer mon compte</em>) ou en suivant la procédure décrite sur notre page dédiée : <a href="./delete-account.html">Suppression de compte</a>.</li>
+      </ul>
+
+      <h2>6. Public visé (18 ans et plus)</h2>
+      <p>
+        L'application Machi est conçue et réservée exclusivement aux <strong>parents et adultes responsables (18 ans et plus)</strong>. Les enfants n'utilisent pas l'application et ne créent pas de compte.
+      </p>
+
+      <h2>7. Vos droits (RGPD) et contact</h2>
+      <p>
+        Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation et de portabilité sur vos données personnelles. Vous pouvez modifier votre profil et vos enfants directement dans l'application, supprimer votre compte en un geste, ou nous écrire à tout moment à : <a href="mailto:support@ohtamaria.com">support@ohtamaria.com</a>.
+      </p>
+
+      <hr />
+
+      <h2>English Summary — Privacy Policy</h2>
+      <p>
+        <strong>Machi</strong> collects account information (name, email, user ID), parent-entered family/children details (first name, age, illustrative icon), and one-time foreground GPS coordinates when checking into or adding a venue. Data is encrypted in transit (HTTPS/TLS), stored via Supabase, never sold or used for advertising/tracking, and shared only with families you explicitly connect with via invitation. Intended exclusively for adults/parents (18+). You can delete your account and personal data anytime inside the app or via <a href="mailto:support@ohtamaria.com">support@ohtamaria.com</a>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
